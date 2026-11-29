@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Material+Icons|Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Streamly — video platform UI</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="left-section">
+        <i class="material-icons menu-btn">menu</i>
+        <a href="#" class="brand" aria-label="Streamly home">
+          <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+            <rect width="28" height="28" rx="9" fill="#4F46E5" />
+            <path d="M11 9.2 19.4 14 11 18.8z" fill="#fff" />
+          </svg>
+          <span class="brand-name">Streamly</span>
+        </a>
+      </div>
+
+      <div class="mid-section">
+        <form action="">
+          <input type="text" placeholder="Search" aria-label="Search" />
+          <button type="submit" aria-label="Search">
+            <i class="material-icons">search</i>
+          </button>
+        </form>
+        <i class="material-icons mic">mic</i>
+      </div>
+
+      <div class="right-section">
+        <a href="#" aria-label="Create"><i class="material-icons">video_call</i></a>
+        <a href="#" aria-label="Apps"><i class="material-icons">apps</i></a>
+        <a href="#" aria-label="Notifications"><i class="material-icons">notifications</i></a>
+        <a href="#" aria-label="Account"><i class="material-icons">account_circle</i></a>
+      </div>
+    </header>
+
+    <div class="content-area">
+      <aside>
+        <nav>
+          <a href="#" class="nav-link active">
+            <i class="material-icons">home</i>
+            <span id="active-span">Home</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <i class="material-icons-outlined">explore</i>
+            <span>Explore</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <i class="material-icons-outlined">subscriptions</i>
+            <span>Subscriptions</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <i class="material-icons-outlined">ondemand_video</i>
+            <span>Originals</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <i class="material-icons">play_circle_outline</i>
+            <span>Streamly Music</span>
+          </a>
+
+          <hr />
+
+          <a href="#" class="nav-link">
+            <i class="material-icons">video_library</i>
+            <span>Library</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <i class="material-icons">history</i>
+            <span>History</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <i class="material-icons-outlined">smart_display</i>
+            <span>Your videos</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <i class="material-icons-outlined">watch_later</i>
+            <span>Watch later</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <i class="material-icons-outlined">download</i>
+            <span>Downloads</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <i class="material-icons-outlined">thumb_up</i>
+            <span>Liked videos</span>
+          </a>
+
+          <hr />
+
+          <p>Subscriptions</p>
+
+          <a href="#" class="nav-link">
+            <img class="channel-img" src="https://i.pravatar.cc/40?img=12" alt="Code with Sara" />
+            <span>Code with Sara</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <img class="channel-img" src="https://i.pravatar.cc/40?img=33" alt="Dev Diaries" />
+            <span>Dev Diaries</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <img class="channel-img" src="https://i.pravatar.cc/40?img=52" alt="JS Weekly" />
+            <span>JS Weekly</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <img class="channel-img" src="https://i.pravatar.cc/40?img=8" alt="Frontend Focus" />
+            <span>Frontend Focus</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <img class="channel-img" src="https://i.pravatar.cc/40?img=25" alt="CSS Corner" />
+            <span>CSS Corner</span>
+          </a>
+        </nav>
+      </aside>
+
+      <main>
+        <div class="videos-container">
+          <div class="video">
+            <div class="thumbnail">
+              <img src="https://picsum.photos/seed/dev1/320/180" alt="Video thumbnail" />
+              <span class="duration">12:04</span>
+            </div>
+            <div class="video-details">
+              <div class="creator-image">
+                <img src="https://i.pravatar.cc/40?img=68" alt="Fares Salem" />
+              </div>
+              <div class="title">
+                <a href="#" class="video_title">I built my first portfolio as a web developer</a>
+                <a href="#" class="video_creator">Fares Salem</a>
+                <span>10M views &middot; 2 days ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video">
+            <div class="thumbnail">
+              <img src="https://picsum.photos/seed/css2/320/180" alt="Video thumbnail" />
+              <span class="duration">21:37</span>
+            </div>
+            <div class="video-details">
+              <div class="creator-image">
+                <img src="https://i.pravatar.cc/40?img=12" alt="Code with Sara" />
+              </div>
+              <div class="title">
+                <a href="#" class="video_title">Learn CSS Grid in 20 minutes</a>
+                <a href="#" class="video_creator">Code with Sara</a>
+                <span>842K views &middot; 1 week ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video">
+            <div class="thumbnail">
+              <img src="https://picsum.photos/seed/next3/320/180" alt="Video thumbnail" />
+              <span class="duration">15:52</span>
+            </div>
+            <div class="video-details">
+              <div class="creator-image">
+                <img src="https://i.pravatar.cc/40?img=33" alt="Dev Diaries" />
+              </div>
+              <div class="title">
+                <a href="#" class="video_title">Why I switched from React to Next.js</a>
+                <a href="#" class="video_creator">Dev Diaries</a>
+                <span>1.2M views &middot; 3 weeks ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video">
+            <div class="thumbnail">
+              <img src="https://picsum.photos/seed/api4/320/180" alt="Video thumbnail" />
+              <span class="duration">48:19</span>
+            </div>
+            <div class="video-details">
+              <div class="creator-image">
+                <img src="https://i.pravatar.cc/40?img=14" alt="Backend Basics" />
+              </div>
+              <div class="title">
+                <a href="#" class="video_title">Building a REST API from scratch</a>
+                <a href="#" class="video_creator">Backend Basics</a>
+                <span>356K views &middot; 1 month ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video">
+            <div class="thumbnail">
+              <img src="https://picsum.photos/seed/js5/320/180" alt="Video thumbnail" />
+              <span class="duration">9:45</span>
+            </div>
+            <div class="video-details">
+              <div class="creator-image">
+                <img src="https://i.pravatar.cc/40?img=52" alt="JS Weekly" />
+              </div>
+              <div class="title">
+                <a href="#" class="video_title">10 JavaScript tricks you should know before your first job</a>
+                <a href="#" class="video_creator">JS Weekly</a>
+                <span>2.1M views &middot; 5 days ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video">
+            <div class="thumbnail">
+              <img src="https://picsum.photos/seed/desk6/320/180" alt="Video thumbnail" />
+              <span class="duration">7:28</span>
+            </div>
+            <div class="video-details">
+              <div class="creator-image">
+                <img src="https://i.pravatar.cc/40?img=60" alt="Omar Khaled" />
+              </div>
+              <div class="title">
+                <a href="#" class="video_title">My home office setup for 2026</a>
+                <a href="#" class="video_creator">Omar Khaled</a>
+                <span>98K views &middot; 4 days ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video">
+            <div class="thumbnail">
+              <img src="https://picsum.photos/seed/hooks7/320/180" alt="Video thumbnail" />
+              <span class="duration">26:10</span>
+            </div>
+            <div class="video-details">
+              <div class="creator-image">
+                <img src="https://i.pravatar.cc/40?img=8" alt="Frontend Focus" />
+              </div>
+              <div class="title">
+                <a href="#" class="video_title">React hooks explained simply</a>
+                <a href="#" class="video_creator">Frontend Focus</a>
+                <span>1.5M views &middot; 2 months ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video">
+            <div class="thumbnail">
+              <img src="https://picsum.photos/seed/day8/320/180" alt="Video thumbnail" />
+              <span class="duration">14:03</span>
+            </div>
+            <div class="video-details">
+              <div class="creator-image">
+                <img src="https://i.pravatar.cc/40?img=45" alt="Lina Hassan" />
+              </div>
+              <div class="title">
+                <a href="#" class="video_title">A day in the life of a junior developer</a>
+                <a href="#" class="video_creator">Lina Hassan</a>
+                <span>430K views &middot; 6 days ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video">
+            <div class="thumbnail">
+              <img src="https://picsum.photos/seed/flex9/320/180" alt="Video thumbnail" />
+              <span class="duration">18:22</span>
+            </div>
+            <div class="video-details">
+              <div class="creator-image">
+                <img src="https://i.pravatar.cc/40?img=25" alt="CSS Corner" />
+              </div>
+              <div class="title">
+                <a href="#" class="video_title">Flexbox vs Grid: when to use each</a>
+                <a href="#" class="video_creator">CSS Corner</a>
+                <span>670K views &middot; 2 weeks ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video">
+            <div class="thumbnail">
+              <img src="https://picsum.photos/seed/job10/320/180" alt="Video thumbnail" />
+              <span class="duration">22:47</span>
+            </div>
+            <div class="video-details">
+              <div class="creator-image">
+                <img src="https://i.pravatar.cc/40?img=11" alt="Youssef Adel" />
+              </div>
+              <div class="title">
+                <a href="#" class="video_title">How I got my first developer job with no experience</a>
+                <a href="#" class="video_creator">Youssef Adel</a>
+                <span>3.4M views &middot; 1 month ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video">
+            <div class="thumbnail">
+              <img src="https://picsum.photos/seed/debug11/320/180" alt="Video thumbnail" />
+              <span class="duration">11:36</span>
+            </div>
+            <div class="video-details">
+              <div class="creator-image">
+                <img src="https://i.pravatar.cc/40?img=57" alt="Clean Code Daily" />
+              </div>
+              <div class="title">
+                <a href="#" class="video_title">Debugging like a pro with Chrome DevTools</a>
+                <a href="#" class="video_creator">Clean Code Daily</a>
+                <span>215K views &middot; 3 days ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video">
+            <div class="thumbnail">
+              <img src="https://picsum.photos/seed/deploy12/320/180" alt="Video thumbnail" />
+              <span class="duration">5:14</span>
+            </div>
+            <div class="video-details">
+              <div class="creator-image">
+                <img src="https://i.pravatar.cc/40?img=31" alt="Ship It" />
+              </div>
+              <div class="title">
+                <a href="#" class="video_title">Deploying a React app in 5 minutes</a>
+                <a href="#" class="video_creator">Ship It</a>
+                <span>88K views &middot; 1 day ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
